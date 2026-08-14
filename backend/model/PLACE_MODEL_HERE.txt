@@ -1,0 +1,6 @@
+Place your trained model file here:
+
+  ai_image_spotter.pth
+
+This file is NOT included in the repository — it contains trained weights
+specific to your project. See the backend README.md for details.
